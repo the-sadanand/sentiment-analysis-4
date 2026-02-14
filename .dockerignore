@@ -1,0 +1,48 @@
+# Git
+.git
+.gitignore
+
+# Docker
+docker-compose.yml
+.dockerignore
+
+# Env files
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Node
+node_modules
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Tests / docs
+tests/
+docs/
+README.md
+ARCHITECTURE.md
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# IDE
+.vscode
+.idea
